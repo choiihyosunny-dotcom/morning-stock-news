@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T02:55:24.028Z",
+  "updatedAt": "2026-12-07T02:57:55.723Z",
   "indices": [
     {
       "name": "코스피",
-      "value": 5241.55,
-      "change": -276.72,
-      "changePercent": -5.01
+      "value": 5277.92,
+      "change": 36.37,
+      "changePercent": 0.69
     },
     {
       "name": "코스닥",
-      "value": 711.39,
-      "change": -44.74,
-      "changePercent": -5.92
+      "value": 713.08,
+      "change": 1.69,
+      "changePercent": 0.24
     }
   ]
 }
